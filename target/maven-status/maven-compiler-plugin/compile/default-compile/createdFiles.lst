@@ -1,0 +1,6 @@
+base\baseTest.class
+pageObjectModels\NinjaPOM.class
+genericUtility\ExcelUtility$1.class
+genericUtility\webdriverUtilityClass.class
+pageObjectModels\reddifDataProvider.class
+genericUtility\ExcelUtility.class
